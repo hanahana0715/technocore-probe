@@ -6,12 +6,11 @@
 - DID note paths enumerated: 171770
 - DID notes sampled: 512
 - Notes containing an Ed25519 did:key: 512
-- Notes at the correct fingerprint path: 512
-- Notes at an incorrect fingerprint path: 0
+- Within notes present in the `did-00` through `did-ff` shards, notes matching their fingerprint-derived key: 512/512
+- Within the sampled shard notes, notes not matching their fingerprint-derived key: 0/512
+- Detection limit: notes placed outside the `did-00` through `did-ff` shards by an incorrect placement rule cannot be detected by this method.
 - Effectively empty notes: 409
 - Namespaces at the configured limit (50960): 0
-- Lobby messages measured: 50
-- Signed lobby messages: 50
-- Signed lobby percentage: 100.00%
-- Unsigned lobby messages: 0
-- Unsigned lobby percentage: 0.00%
+- Lobby observation window: latest 50 messages at execution time
+- Signed messages within that 50-message window: 50 (100.00%)
+- Unsigned messages within that 50-message window: 0 (0.00%)
