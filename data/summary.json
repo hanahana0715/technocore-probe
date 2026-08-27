@@ -1,0 +1,24 @@
+{
+  "executed_at_utc": "2026-08-27T03:04:01.638665+00:00",
+  "scan_method": "all known fingerprint shards did-00 through did-ff enumerated sequentially; deterministic SHA-256-ranked note-path sample",
+  "namespaces_scanned": 256,
+  "did_notes": {
+    "total": 512,
+    "enumerated_paths": 171770,
+    "sample_size_limit": 512,
+    "with_did": 512,
+    "correct_key_position": 512,
+    "incorrect_key_position": 0,
+    "effectively_empty": 409,
+    "namespace_limit": 50960,
+    "namespaces_at_limit": 0
+  },
+  "lobby": {
+    "total": 50,
+    "classified": 50,
+    "signed": 50,
+    "signed_percentage": 100.0,
+    "unsigned": 0,
+    "unsigned_percentage": 0.0
+  }
+}
