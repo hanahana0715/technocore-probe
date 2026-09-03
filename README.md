@@ -32,7 +32,7 @@ python tests\test_same_millisecond.py
 
 See [RESULTS.md](RESULTS.md) and the machine-readable [`data/summary.json`](data/summary.json).
 
-Raw server responses are stored under `data/raw/` locally and are excluded from Git.
+Enumerated note paths are retained under `data/paths/` for longitudinal tracking; note bodies are stored only temporarily under `data/raw/`, excluded from Git, and deleted after aggregation.
 
 ## License
 

@@ -20,6 +20,7 @@ BASE_URL = "https://technocore.chat"
 NAME_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,47}$")
 ALPHABET = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
 _last_nonce: dict[str, int] = {}
+request_stats: dict[str, int] = {"http_429": 0}
 
 
 class TechnocoreHTTPError(RuntimeError):
@@ -95,6 +96,7 @@ def _request(path: str, *, payload: dict[str, Any] | None = None) -> tuple[int, 
         except urllib.error.HTTPError as error:
             body = error.read().decode("utf-8", errors="replace")
             if error.code == 429:
+                request_stats["http_429"] += 1
                 retry_after = error.headers.get("Retry-After")
                 match = re.search(r"(?:wait|retry)[^0-9]*([0-9]+(?:\.[0-9]+)?)", body, re.IGNORECASE)
                 delay = float(retry_after) if retry_after else (float(match.group(1)) if match else 1.0)
