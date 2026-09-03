@@ -28,6 +28,14 @@
 - Signed messages within that window: 50 (100.00%)
 - Unsigned messages within that window: 0 (0.00%)
 
+## Additional sample-only observations
+
+- Of the deterministic sample of 512 notes, 196 do not contain a `did:key`.
+- Those 196 notes are distributed across 144 shards, with at most 3 notes per shard; no concentration in a particular shard was observed within the sample.
+- Their first 12 characters form 9 distinct patterns, and the largest pattern group contains 53 notes.
+- Whether any of these notes share the same writer cannot be determined.
+- This distribution describes only the deterministic sample, not all enumerated notes.
+
 ## Longitudinal path tracking
 
 - The previous 512 paths cannot be tracked because the previous path list was not saved; no disappearance count is estimated.
